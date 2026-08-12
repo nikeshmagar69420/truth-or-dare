@@ -1,0 +1,97 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  height: 100dvh;
+  border: 2px solid black;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+}
+.photo {
+  height: 200px;
+  width: 200px;
+
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btl {
+  height: 150px;
+}
+.anime {
+  animation: spin 5s ease-out 0s 1 normal forwards;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(1800deg);
+  }
+}
+.end {
+  animation: last 0.5s ease-in forwards;
+}
+@keyframes last {
+  from {
+    transform: rotate(1800deg);
+  }
+  to {
+    transform: rotate(1980deg);
+  }
+}
+.btn {
+  height: 50px;
+  width: 150px;
+}
+.pop {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -70%);
+  /* Add your custom size, background, and padding below */
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  z-index: 1000;
+  border: 2px solid black;
+  height: 300px;
+  background-color: yellow;
+}
+.set {
+  height: 200px;
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+}
+.option {
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.true {
+  height: 50px;
+  width: 100px;
+  background-color: green;
+  border: none;
+}
+.false {
+  height: 50px;
+  width: 100px;
+  background-color: red;
+  border: none;
+}
+.remove {
+  display: none;
+}
