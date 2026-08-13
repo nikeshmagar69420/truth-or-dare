@@ -1,6 +1,6 @@
 let cont = document.querySelector(".btl");
 let hello = document.querySelectorAll(".hello");
-let audio = new Audio("sound.mp3");
+
 let btn = document.querySelector(".btn");
 let pop = document.querySelector(".pop");
 
@@ -20,7 +20,22 @@ btn.addEventListener("click", () => {
 });
 hello.forEach((btn) => {
   btn.addEventListener("click", () => {
-    audio.currentTime = 0;
-    audio.play();
+    pop.classList.add("remove");
+    const video = document.createElement("video");
+    video.src = "vid.mp4";
+    video.autoplay = true;
+    // video.controls = true;
+    video.style.position = "fixed";
+    video.style.top = "0";
+    video.style.left = "0";
+    video.style.width = "100vw";
+    video.style.height = "100dvh";
+    video.style.objectFit = "cover";
+    video.style.zIndex = "999";
+    document.body.appendChild(video);
+    video.addEventListener("ended", () => {
+      video.remove();
+    });
+    video.play();
   });
 });
